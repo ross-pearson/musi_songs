@@ -1,0 +1,529 @@
+{
+ "title": "Two Chord Stroll",
+ "artist": "Musi",
+ "bpm": 70,
+ "notes": [
+  {
+   "time": 0,
+   "duration": 1.5428571428571427,
+   "midi": 40,
+   "string": 0,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 0.008,
+   "duration": 1.5428571428571427,
+   "midi": 47,
+   "string": 1,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 0.016,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 0.024,
+   "duration": 1.5428571428571427,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 0.032,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 0.04,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 1.7142857142857142,
+   "duration": 0.7714285714285714,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 2.571428571428571,
+   "duration": 0.7714285714285714,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 3.4285714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 45,
+   "string": 1,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 3.4365714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 3.4445714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 57,
+   "string": 3,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 3.4525714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 3.4605714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 5.142857142857142,
+   "duration": 0.7714285714285714,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 6,
+   "duration": 0.7714285714285714,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 6.857142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 40,
+   "string": 0,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 6.865142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 47,
+   "string": 1,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 6.873142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 6.881142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 6.889142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 6.897142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 8.571428571428571,
+   "duration": 0.7714285714285714,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 9.428571428571427,
+   "duration": 0.7714285714285714,
+   "midi": 57,
+   "string": 3,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 10.285714285714285,
+   "duration": 1.5428571428571427,
+   "midi": 45,
+   "string": 1,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 10.293714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 10.301714285714285,
+   "duration": 1.5428571428571427,
+   "midi": 57,
+   "string": 3,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 10.309714285714284,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 10.317714285714285,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 11.999999999999998,
+   "duration": 0.7714285714285714,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 12.857142857142856,
+   "duration": 0.7714285714285714,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 13.714285714285714,
+   "duration": 1.5428571428571427,
+   "midi": 40,
+   "string": 0,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 13.722285714285713,
+   "duration": 1.5428571428571427,
+   "midi": 47,
+   "string": 1,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 13.730285714285714,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 13.738285714285713,
+   "duration": 1.5428571428571427,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 13.746285714285714,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 13.754285714285713,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 15.428571428571427,
+   "duration": 0.7714285714285714,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 16.285714285714285,
+   "duration": 0.7714285714285714,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 17.142857142857142,
+   "duration": 1.5428571428571427,
+   "midi": 45,
+   "string": 1,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 17.15085714285714,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 17.15885714285714,
+   "duration": 1.5428571428571427,
+   "midi": 57,
+   "string": 3,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 17.166857142857143,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 17.174857142857142,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 18.857142857142858,
+   "duration": 0.7714285714285714,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 19.714285714285715,
+   "duration": 0.7714285714285714,
+   "midi": 62,
+   "string": 4,
+   "fret": 3,
+   "finger": 3
+  },
+  {
+   "time": 20.57142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 40,
+   "string": 0,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 20.57942857142857,
+   "duration": 1.5428571428571427,
+   "midi": 47,
+   "string": 1,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 20.587428571428568,
+   "duration": 1.5428571428571427,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 20.59542857142857,
+   "duration": 1.5428571428571427,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 20.60342857142857,
+   "duration": 1.5428571428571427,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 20.61142857142857,
+   "duration": 1.5428571428571427,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 22.285714285714285,
+   "duration": 0.7714285714285714,
+   "midi": 57,
+   "string": 3,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 23.14285714285714,
+   "duration": 0.7714285714285714,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 24,
+   "duration": 3.0857142857142854,
+   "midi": 40,
+   "string": 0,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 24.008,
+   "duration": 3.0857142857142854,
+   "midi": 47,
+   "string": 1,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 24.016,
+   "duration": 3.0857142857142854,
+   "midi": 52,
+   "string": 2,
+   "fret": 2,
+   "finger": 2
+  },
+  {
+   "time": 24.024,
+   "duration": 3.0857142857142854,
+   "midi": 55,
+   "string": 3,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 24.032,
+   "duration": 3.0857142857142854,
+   "midi": 59,
+   "string": 4,
+   "fret": 0,
+   "finger": 0
+  },
+  {
+   "time": 24.04,
+   "duration": 3.0857142857142854,
+   "midi": 64,
+   "string": 5,
+   "fret": 0,
+   "finger": 0
+  }
+ ],
+ "strums": [
+  {
+   "time": 0,
+   "duration": 1.5428571428571427,
+   "chord": "Em",
+   "direction": "down"
+  },
+  {
+   "time": 3.4285714285714284,
+   "duration": 1.5428571428571427,
+   "chord": "Asus2",
+   "direction": "down"
+  },
+  {
+   "time": 6.857142857142857,
+   "duration": 1.5428571428571427,
+   "chord": "Em",
+   "direction": "down"
+  },
+  {
+   "time": 10.285714285714285,
+   "duration": 1.5428571428571427,
+   "chord": "Asus2",
+   "direction": "down"
+  },
+  {
+   "time": 13.714285714285714,
+   "duration": 1.5428571428571427,
+   "chord": "Em",
+   "direction": "down"
+  },
+  {
+   "time": 17.142857142857142,
+   "duration": 1.5428571428571427,
+   "chord": "Asus2",
+   "direction": "down"
+  },
+  {
+   "time": 20.57142857142857,
+   "duration": 1.5428571428571427,
+   "chord": "Em",
+   "direction": "down"
+  },
+  {
+   "time": 24,
+   "duration": 3.0857142857142854,
+   "chord": "Em",
+   "direction": "down"
+  }
+ ]
+}

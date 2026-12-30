@@ -1,0 +1,688 @@
+{
+ "title": "Jingle Bells (chorus)",
+ "artist": "James Lord Pierpont",
+ "bpm": 100,
+ "key": 0,
+ "difficulty": 1,
+ "source": {
+  "from": "Traditional tune, arranged for Musi",
+  "licence": "Public domain"
+ },
+ "notes": [
+  {
+   "time": 0,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 0.6,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 1.2,
+   "duration": 1.104,
+   "midi": 64
+  },
+  {
+   "time": 2.4,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 3,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 3.6,
+   "duration": 1.104,
+   "midi": 64
+  },
+  {
+   "time": 4.8,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 5.4,
+   "duration": 0.552,
+   "midi": 67
+  },
+  {
+   "time": 6,
+   "duration": 0.828,
+   "midi": 60
+  },
+  {
+   "time": 6.9,
+   "duration": 0.276,
+   "midi": 62
+  },
+  {
+   "time": 7.2,
+   "duration": 2.208,
+   "midi": 64
+  },
+  {
+   "time": 9.6,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 10.2,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 10.8,
+   "duration": 0.828,
+   "midi": 65
+  },
+  {
+   "time": 11.7,
+   "duration": 0.276,
+   "midi": 65
+  },
+  {
+   "time": 12,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 12.6,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 13.2,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 13.8,
+   "duration": 0.276,
+   "midi": 64
+  },
+  {
+   "time": 14.1,
+   "duration": 0.276,
+   "midi": 64
+  },
+  {
+   "time": 14.4,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 15,
+   "duration": 0.552,
+   "midi": 62
+  },
+  {
+   "time": 15.6,
+   "duration": 0.552,
+   "midi": 62
+  },
+  {
+   "time": 16.2,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 16.8,
+   "duration": 1.104,
+   "midi": 62
+  },
+  {
+   "time": 18,
+   "duration": 1.104,
+   "midi": 67
+  },
+  {
+   "time": 19.2,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 19.8,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 20.4,
+   "duration": 1.104,
+   "midi": 64
+  },
+  {
+   "time": 21.6,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 22.2,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 22.8,
+   "duration": 1.104,
+   "midi": 64
+  },
+  {
+   "time": 24,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 24.6,
+   "duration": 0.552,
+   "midi": 67
+  },
+  {
+   "time": 25.2,
+   "duration": 0.828,
+   "midi": 60
+  },
+  {
+   "time": 26.1,
+   "duration": 0.276,
+   "midi": 62
+  },
+  {
+   "time": 26.4,
+   "duration": 2.208,
+   "midi": 64
+  },
+  {
+   "time": 28.8,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 29.4,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 30,
+   "duration": 0.828,
+   "midi": 65
+  },
+  {
+   "time": 30.9,
+   "duration": 0.276,
+   "midi": 65
+  },
+  {
+   "time": 31.2,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 31.8,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 32.4,
+   "duration": 0.552,
+   "midi": 64
+  },
+  {
+   "time": 33,
+   "duration": 0.276,
+   "midi": 64
+  },
+  {
+   "time": 33.3,
+   "duration": 0.276,
+   "midi": 64
+  },
+  {
+   "time": 33.6,
+   "duration": 0.552,
+   "midi": 67
+  },
+  {
+   "time": 34.2,
+   "duration": 0.552,
+   "midi": 67
+  },
+  {
+   "time": 34.8,
+   "duration": 0.552,
+   "midi": 65
+  },
+  {
+   "time": 35.4,
+   "duration": 0.552,
+   "midi": 62
+  },
+  {
+   "time": 36,
+   "duration": 2.208,
+   "midi": 60
+  }
+ ],
+ "backingTracks": [
+  {
+   "name": "Piano, right hand",
+   "piano": true,
+   "voice": "piano",
+   "volume": 0.7,
+   "notes": [
+    {
+     "time": 0,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 0.6,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 1.2,
+     "duration": 1.104,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 2.4,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 3,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 3.6,
+     "duration": 1.104,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 4.8,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 5.4,
+     "duration": 0.552,
+     "midi": 67,
+     "hand": "right"
+    },
+    {
+     "time": 6,
+     "duration": 0.828,
+     "midi": 60,
+     "hand": "right"
+    },
+    {
+     "time": 6.9,
+     "duration": 0.276,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 7.2,
+     "duration": 2.208,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 9.6,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 10.2,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 10.8,
+     "duration": 0.828,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 11.7,
+     "duration": 0.276,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 12,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 12.6,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 13.2,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 13.8,
+     "duration": 0.276,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 14.1,
+     "duration": 0.276,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 14.4,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 15,
+     "duration": 0.552,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 15.6,
+     "duration": 0.552,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 16.2,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 16.8,
+     "duration": 1.104,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 18,
+     "duration": 1.104,
+     "midi": 67,
+     "hand": "right"
+    },
+    {
+     "time": 19.2,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 19.8,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 20.4,
+     "duration": 1.104,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 21.6,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 22.2,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 22.8,
+     "duration": 1.104,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 24,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 24.6,
+     "duration": 0.552,
+     "midi": 67,
+     "hand": "right"
+    },
+    {
+     "time": 25.2,
+     "duration": 0.828,
+     "midi": 60,
+     "hand": "right"
+    },
+    {
+     "time": 26.1,
+     "duration": 0.276,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 26.4,
+     "duration": 2.208,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 28.8,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 29.4,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 30,
+     "duration": 0.828,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 30.9,
+     "duration": 0.276,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 31.2,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 31.8,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 32.4,
+     "duration": 0.552,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 33,
+     "duration": 0.276,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 33.3,
+     "duration": 0.276,
+     "midi": 64,
+     "hand": "right"
+    },
+    {
+     "time": 33.6,
+     "duration": 0.552,
+     "midi": 67,
+     "hand": "right"
+    },
+    {
+     "time": 34.2,
+     "duration": 0.552,
+     "midi": 67,
+     "hand": "right"
+    },
+    {
+     "time": 34.8,
+     "duration": 0.552,
+     "midi": 65,
+     "hand": "right"
+    },
+    {
+     "time": 35.4,
+     "duration": 0.552,
+     "midi": 62,
+     "hand": "right"
+    },
+    {
+     "time": 36,
+     "duration": 2.208,
+     "midi": 60,
+     "hand": "right"
+    }
+   ]
+  },
+  {
+   "name": "Piano, left hand",
+   "piano": true,
+   "voice": "piano",
+   "volume": 0.7,
+   "notes": [
+    {
+     "time": 0,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 2.4,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 4.8,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 7.2,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 9.6,
+     "duration": 2.208,
+     "midi": 53,
+     "hand": "left"
+    },
+    {
+     "time": 12,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 14.4,
+     "duration": 2.208,
+     "midi": 55,
+     "hand": "left"
+    },
+    {
+     "time": 16.8,
+     "duration": 2.208,
+     "midi": 55,
+     "hand": "left"
+    },
+    {
+     "time": 19.2,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 21.6,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 24,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 26.4,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 28.8,
+     "duration": 2.208,
+     "midi": 53,
+     "hand": "left"
+    },
+    {
+     "time": 31.2,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    },
+    {
+     "time": 33.6,
+     "duration": 2.208,
+     "midi": 55,
+     "hand": "left"
+    },
+    {
+     "time": 36,
+     "duration": 2.208,
+     "midi": 48,
+     "hand": "left"
+    }
+   ]
+  }
+ ]
+}

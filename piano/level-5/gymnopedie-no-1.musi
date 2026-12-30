@@ -3,6 +3,13 @@
  "artist": "Erik Satie",
  "bpm": 60,
  "key": 2,
+ "meter": [
+  {
+   "at": 0,
+   "top": 3,
+   "bottom": 4
+  }
+ ],
  "difficulty": 5,
  "source": {
   "from": "Mutopia Project",

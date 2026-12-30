@@ -3,6 +3,13 @@
  "artist": "Pyotr Tchaikovsky",
  "bpm": 70,
  "key": -2,
+ "meter": [
+  {
+   "at": 0,
+   "top": 2,
+   "bottom": 4
+  }
+ ],
  "difficulty": 3,
  "source": {
   "from": "Mutopia Project",

@@ -3,6 +3,13 @@
  "artist": "Frédéric Chopin",
  "bpm": 120,
  "key": 3,
+ "meter": [
+  {
+   "at": 1,
+   "top": 3,
+   "bottom": 4
+  }
+ ],
  "difficulty": 4,
  "source": {
   "from": "Mutopia Project",

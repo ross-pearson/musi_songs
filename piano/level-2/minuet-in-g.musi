@@ -3,6 +3,13 @@
  "artist": "Christian Petzold (once thought to be Bach)",
  "bpm": 132,
  "key": 1,
+ "meter": [
+  {
+   "at": 0,
+   "top": 3,
+   "bottom": 4
+  }
+ ],
  "difficulty": 2,
  "source": {
   "from": "Mutopia Project",

@@ -3,6 +3,18 @@
  "artist": "Ludwig van Beethoven",
  "bpm": 72,
  "key": 0,
+ "meter": [
+  {
+   "at": 0.5,
+   "top": 3,
+   "bottom": 8
+  },
+  {
+   "at": 12,
+   "top": 3,
+   "bottom": 8
+  }
+ ],
  "difficulty": 5,
  "source": {
   "from": "Mutopia Project",

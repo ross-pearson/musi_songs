@@ -3,6 +3,13 @@
  "artist": "Robert Schumann",
  "bpm": 152,
  "key": 0,
+ "meter": [
+  {
+   "at": 0.5,
+   "top": 6,
+   "bottom": 8
+  }
+ ],
  "difficulty": 3,
  "source": {
   "from": "Mutopia Project",

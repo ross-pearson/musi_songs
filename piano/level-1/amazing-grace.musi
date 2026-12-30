@@ -3,6 +3,13 @@
  "artist": "Traditional",
  "bpm": 80,
  "key": 1,
+ "meter": [
+  {
+   "at": 0,
+   "top": 3,
+   "bottom": 4
+  }
+ ],
  "difficulty": 1,
  "source": {
   "from": "Traditional tune, arranged for Musi",

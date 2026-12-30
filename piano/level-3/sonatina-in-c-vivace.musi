@@ -3,6 +3,13 @@
  "artist": "Muzio Clementi",
  "bpm": 80,
  "key": 0,
+ "meter": [
+  {
+   "at": 0,
+   "top": 3,
+   "bottom": 8
+  }
+ ],
  "difficulty": 3,
  "source": {
   "from": "Mutopia Project",

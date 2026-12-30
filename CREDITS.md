@@ -30,6 +30,7 @@ Converted in the same way from files that the Mutopia Project lists as public do
 - `prelude-in-c-minor.musi`: [472](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=472)
 - `prelude-in-e-minor.musi`: [468](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=468)
 - `fur-elise.musi`: [931](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931)
+- `fur-elise-right-hand.musi`: made from `fur-elise.musi`
 - `gymnopedie-no-1.musi`: [37](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37)
 
 The four songs in `piano/level-1` are traditional or out-of-copyright tunes, in easy

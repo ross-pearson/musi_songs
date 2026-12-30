@@ -27,6 +27,7 @@ a guide.
 | 4 | Prelude in A | Frédéric Chopin | Graded list [1] |
 | 4 | Prelude in C minor | Frédéric Chopin | Graded list [1] |
 | 4 | Of Foreign Lands and People | Robert Schumann | Graded list [1] |
+| 4 | Für Elise (right hand) | Ludwig van Beethoven | Our estimate: the full piece is 5 |
 | 5 | Für Elise | Ludwig van Beethoven | AMEB Piano for Leisure 5 [6]; 4 on list [1] |
 | 5 | Gymnopédie No. 1 | Erik Satie | AMEB Piano for Leisure 5 [7]; 6 on list [1] |
 | 5 | Sonata in C (K. 545), first movement | W. A. Mozart | Graded list [1] |

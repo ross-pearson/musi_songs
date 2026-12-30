@@ -35,3 +35,6 @@ Converted in the same way from files that the Mutopia Project lists as public do
 
 The four songs in `piano/level-1` are traditional or out-of-copyright tunes, in easy
 versions written for Musi, and are public domain too.
+
+`late-for-the-train.musi` and `late-for-the-train-right-hand.musi` are an original piece
+written for Musi.
